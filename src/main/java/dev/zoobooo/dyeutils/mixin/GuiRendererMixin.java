@@ -59,7 +59,7 @@ public abstract class GuiRendererMixin {
 				return;
 			}
 
-			chain.process(client.getMainRenderTarget(),
+			chain.process(renderer.mainRenderTarget(),
 					((GameRendererAccessor) renderer).dyeutils$resourcePool());
 		} catch (Throwable t) {
 			Failsafe.report("Vincent reveal post effect", t);

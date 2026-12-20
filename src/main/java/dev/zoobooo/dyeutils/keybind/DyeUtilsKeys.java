@@ -17,7 +17,7 @@ public class DyeUtilsKeys {
 	private static KeyMapping register(String name) {
 		return KeyMappingHelper.registerKeyMapping(new KeyMapping(
 				"key." + DyeUtils.NAMESPACE + "." + name,
-				InputConstants.Type.KEYSYM,
+				InputConstants.Type.KEYBOARD,
 				InputConstants.UNKNOWN.getValue(),
 				CATEGORY));
 	}

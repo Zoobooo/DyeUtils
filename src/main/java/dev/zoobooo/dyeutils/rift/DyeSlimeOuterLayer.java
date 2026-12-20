@@ -37,6 +37,6 @@ public class DyeSlimeOuterLayer extends RenderLayer<SlimeRenderState, SlimeModel
 		RenderType renderType = outlineOnly ? RenderTypes.outline(texture) : RenderTypes.entityTranslucent(texture);
 
 		collector.order(1).submitModel(this.model, state, poseStack, renderType, light,
-				LivingEntityRenderer.getOverlayCoords(state, 0.0F), state.outlineColor, null);
+				LivingEntityRenderer.getOverlayCoords(state, 0.0F), state.outlineColor);
 	}
 }

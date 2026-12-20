@@ -2,10 +2,13 @@ package dev.zoobooo.dyeutils.vincent;
 
 import java.util.List;
 
+import com.mojang.blaze3d.platform.InputConstants;
+
 import dev.zoobooo.dyeutils.DyeUtils;
 import dev.zoobooo.dyeutils.mixin.ContainerScreenAccessor;
 import dev.zoobooo.dyeutils.util.Failsafe;
 import dev.zoobooo.dyeutils.vincent.HiddenDyes.Hidden;
+
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenKeyboardEvents;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenMouseEvents;
@@ -24,7 +27,6 @@ import net.minecraft.util.FormattedCharSequence;
 import net.minecraft.world.item.ItemStack;
 
 import org.jspecify.annotations.Nullable;
-import org.lwjgl.glfw.GLFW;
 
 // Vincent's menu shows this year's three boosted dyes outright, so opening it is the whole reveal. This
 // paints over them until they are clicked.
@@ -185,7 +187,7 @@ public final class VincentDyes {
 
 			// Escape gets out of the reveal without closing the menu. A second press closes it as usual,
 			// and the dye stays hidden so it can be clicked again.
-			if (event.key() == GLFW.GLFW_KEY_ESCAPE) cancel();
+			if (event.key() == InputConstants.KEY_ESCAPE) cancel();
 
 			return false;
 		} catch (Throwable t) {

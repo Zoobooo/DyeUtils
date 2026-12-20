@@ -118,9 +118,9 @@ own jar. new versions are still installed by hand.
 
 ## requirements
 
-- minecraft 26.1.2
-- fabric loader 0.19.3 or newer
-- fabric api
+- minecraft 26.3
+- fabric loader 0.20.1 or newer
+- fabric api 0.160.5+26.3 or newer
 - fabric language kotlin
 
 yacl and dandelion are bundled, so you do not need to install them separately. mod menu is optional.
@@ -134,9 +134,6 @@ needs jdk 25.
 ```
 
 the jar lands in `build/libs`.
-
-`libs/dandelion-1.0.0-alpha.21+26.1.jar` is vendored because that version was never published to a
-maven repository. it is the first one with a key mapping option, which the hotkey rows use.
 
 ## releasing
 

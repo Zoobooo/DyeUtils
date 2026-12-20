@@ -10,11 +10,6 @@ base {
 }
 
 repositories {
-	// Dandelion alpha.21 is not on any maven; see the note in gradle.properties.
-	flatDir {
-		dirs 'libs'
-	}
-
 	exclusiveContent {
 		forRepository {
 			maven { url = "https://maven.terraformersmc.com/releases" }

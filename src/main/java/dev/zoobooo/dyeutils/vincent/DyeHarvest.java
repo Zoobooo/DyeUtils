@@ -27,7 +27,7 @@ public final class DyeHarvest {
 
 	public void tick(Minecraft client) {
 		if (!DyeUtils.config().vincentReveal) return;
-		if (!(client.screen instanceof AbstractContainerScreen<?> screen)) return;
+		if (!(client.gui.screen() instanceof AbstractContainerScreen<?> screen)) return;
 
 		Failsafe.run("Vincent dye harvest", () -> harvest(screen));
 	}

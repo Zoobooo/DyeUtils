@@ -58,7 +58,7 @@ public class MessageScheduler {
 		if (trimmed.isEmpty()) return;
 
 		if (!DyeUtils.config().hideCommandsFromChat) {
-			client.gui.getChat().addRecentChat(trimmed);
+			client.gui.hud.getChat().addRecentChat(trimmed);
 		}
 
 		if (trimmed.startsWith("/")) {

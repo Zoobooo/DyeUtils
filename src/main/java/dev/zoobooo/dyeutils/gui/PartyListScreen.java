@@ -103,7 +103,7 @@ public class PartyListScreen extends RosterScreen {
 	private void openFavourites() {
 		commit();
 		reloadOnReturn = true;
-		minecraft.setScreen(new FavouritesScreen(this));
+		minecraft.gui.setScreen(new FavouritesScreen(this));
 	}
 
 	private void addRow() {

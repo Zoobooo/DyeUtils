@@ -30,7 +30,7 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.EntityTypes;
 
 import org.slf4j.Logger;
 
@@ -56,7 +56,7 @@ public class DyeUtils implements ClientModInitializer {
 						.then(PartyListCommand.build())
 						.then(FavouritesCommand.build())));
 
-		EntityRendererRegistry.register(EntityType.SLIME, DyeSlimeRenderer::new);
+		EntityRendererRegistry.register(EntityTypes.SLIME, DyeSlimeRenderer::new);
 
 		VincentDyes.INSTANCE.init();
 
@@ -89,7 +89,7 @@ public class DyeUtils implements ClientModInitializer {
 		DyeHarvest.INSTANCE.tick(client);
 
 		Screen pending = PENDING_SCREENS.poll();
-		if (pending != null) client.setScreen(pending);
+		if (pending != null) client.gui.setScreen(pending);
 	}
 
 	public static int openScreenLater(Screen screen) {
